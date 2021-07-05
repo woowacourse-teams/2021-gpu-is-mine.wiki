@@ -1,4 +1,4 @@
-Welcome to the 'GPU is mine'
+Welcome to 'GPU is mine'
 
 ### About us
 
