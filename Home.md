@@ -5,9 +5,10 @@ Welcome to 'GPU is mine'
 ### About the service
 
 ### Our logs 
+  
+[2021.07.05~07.11 백엔드회의](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/%5B2%EC%A3%BC%EC%B0%A8-%EB%B0%B1%EC%97%94%EB%93%9C%5D-210705~210711)      
+[2021.07.05~07.11 공통회의](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-210705~210711)    
 [2021.07.02 | 기획 회의 | 기획안 제출](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/2021.07.02-%7C-기획-회의-%7C-기획안-제출)    
 [2021.07.01 | 기획 회의 | 기업 미팅](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/2021.07.01-%7C-기획-회의-%7C-기업-미팅)   
 [2021.06.30 | 기업 미팅 | 질문 리스트](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/2021.06.30-%7C-기업-미팅-%7C-질문-리스트)   
-[2021.06.30 | 시작 회의 | 규칙과 문화](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/2021.06.30-%7C-시작-회의-%7C-규칙과-문화)
-[2021.07.05~07.11 공통회의](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-210705~210711) 
-[2021.07.05~07.11 백엔드회의](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/%5B2%EC%A3%BC%EC%B0%A8-%EB%B0%B1%EC%97%94%EB%93%9C%5D-210705~210711) 
+[2021.06.30 | 시작 회의 | 규칙과 문화](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/2021.06.30-%7C-시작-회의-%7C-규칙과-문화)    
