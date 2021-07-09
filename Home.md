@@ -5,7 +5,7 @@ Welcome to 'GPU is mine'
 ### About the service
 
 ### Tech logs
-[코기, 완태의 젠킨스 적용기](https://ecsimsw.tistory.com/entry/젠킨스와-Github-hook-빌드-자동화)
+[코기, 완태의 젠킨스 적용기](https://ecsimsw.tistory.com/entry/젠킨스와-Github-hook-빌드-자동화)   
 [슬랙으로 깃헙 이벤트 받기](https://ecsimsw.tistory.com/entry/Slack으로-Github-알림-받기-Github-앱-설정하기)
 
 ### Our logs 
