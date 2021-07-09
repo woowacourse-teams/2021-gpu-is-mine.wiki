@@ -2,7 +2,7 @@ Welcome to 'GPU is mine'
 
 ### About us
 
-### About the service
+### About service
 
 ### Tech logs
 [우리 팀 로깅 전략](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/우리-팀의-로깅-전략)   
