@@ -6,6 +6,7 @@ Welcome to 'GPU is mine'
 
 ### Tech logs
 [코기, 완태의 젠킨스 적용기](https://ecsimsw.tistory.com/entry/젠킨스와-Github-hook-빌드-자동화)
+[슬랙으로 깃헙 이벤트 받기](https://ecsimsw.tistory.com/entry/Slack으로-Github-알림-받기-Github-앱-설정하기)
 
 ### Our logs 
 [[2주차] 데이터 및 API 관련회의](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/%5B2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EA%B4%80%EB%A0%A8-%ED%9A%8C%EC%9D%98%5D)           
