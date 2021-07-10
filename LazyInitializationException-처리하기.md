@@ -1,4 +1,4 @@
-지금이 문서를 읽는 당신.
+지금 이 문서를 읽는 당신.
 
 `LazyInitializationException: ... could not initialize proxy - no Session`
 
