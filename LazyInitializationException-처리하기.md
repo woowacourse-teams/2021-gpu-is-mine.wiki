@@ -24,7 +24,7 @@ Hibernate에는 DB와 연결하는 session 있다.
 
    즉시로딩으로 객체를 조회할 때 연관된 모든 객체를 불러온다.  
 
-   연관관계 매핑을 하는 어노테이션(ex @OneToMany)에 `fetch = FetchType.EAGER` 프로퍼티를 추가하면 된다.  
+   연관관계 매핑을 하는 어노테이션(ex `@OneToMany`)에 `fetch = FetchType.EAGER` 프로퍼티를 추가하면 된다.  
 
    즉시로딩이 필요없을 때도 실행된다면 애플리케이션의 성능이 떨어질 우려가 있다.  
 
