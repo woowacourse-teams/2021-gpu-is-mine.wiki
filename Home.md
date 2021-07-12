@@ -4,6 +4,15 @@ Welcome to 'GPU is mine'
 
 ### About service
 
+### 주간 회의 담당
+- 1주차: 코기
+- 2주차: 콜린
+- 3주차: 배럴
+- 4주차: 동동
+- 5주차: 완태
+- 6주차: 에드
+- 7주차: 마갸
+
 ### Tech logs
 [LazyInitializationException 처리하기](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/LazyInitializationException-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0)   
 [우리 팀 로깅 전략](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/우리-팀의-로깅-전략)   
