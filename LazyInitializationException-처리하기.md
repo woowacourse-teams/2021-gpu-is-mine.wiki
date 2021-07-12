@@ -5,8 +5,15 @@
 이 예외가 발생했을거라 생각한다.
 
 # 원인
+JPA에는 두가지 FetchType이 있고, 연관관계 어노테이션에 따라 default FetchType이 다르다.   
 
-JPA는 Lazy Loading(지연로딩)이 default로 잡혀있다.  
+`@ManyToMany`, `@OneToMany`는 기본이 Lazy(지연로딩)이다.   
+
+`@ManyToOne`, `@OneToOne`는 기본이 Eager(즉시로딩)이다.   
+
+이름에서 유추할 수 있듯이 `LazyInitializationException`는 Lazy일 때 발생하는 문제다.
+
+지연로딩 상황을 가정해보자.
 
 객체A안에 객체B가 있다면 JPA는 객체A를 조회할 때 객체B를 Proxy(프록시) 객체로 가져온다.  
 
