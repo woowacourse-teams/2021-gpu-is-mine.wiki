@@ -11,7 +11,7 @@ JPA에는 두가지 FetchType이 있고, 연관관계 어노테이션에 따라 
 
 `@ManyToOne`, `@OneToOne`는 기본이 Eager(즉시로딩)이다.   
 
-이름에서 유추할 수 있듯이 `LazyInitializationException`는 Lazy일 때 발생하는 문제다.
+이름에서 유추할 수 있듯이 `LazyInitializationException`은 Lazy일 때 발생하는 문제다.
 
 지연로딩 상황을 가정해보자.
 
