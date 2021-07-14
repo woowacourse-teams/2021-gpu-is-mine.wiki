@@ -15,6 +15,7 @@ Welcome to 'GPU is mine'
 - 7주차: 마갸
 
 ### Tech logs
+[JobQueue 기술 선택하기 - redis, rabbitMQ, kafka](https://nauni.tistory.com/274)
 [LazyInitializationException 처리하기](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/LazyInitializationException-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0)   
 [우리 팀 로깅 전략](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/우리-팀의-로깅-전략)   
 [코기, 완태의 젠킨스 적용기](https://ecsimsw.tistory.com/entry/젠킨스와-Github-hook-빌드-자동화)   
