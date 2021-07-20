@@ -22,6 +22,7 @@ Welcome to 'GPU is mine'
 - [슬랙으로 깃헙 이벤트 받기](https://ecsimsw.tistory.com/entry/Slack으로-Github-알림-받기-Github-앱-설정하기)
 
 ### Our logs 
+[[4주차 프론트회의] 2021.07.19~07.23](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/%5B4%EC%A3%BC%EC%B0%A8-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%5D-210719~210725)    
 [[4주차-공통회의] 2021.07.19~07.23](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/%5B4%EC%A3%BC%EC%B0%A8-%EA%B3%B5%ED%86%B5%ED%9A%8C%EC%9D%98%5D-2021.07.19~07.23)
 
 [4주차 백엔드회의](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/%5B4%EC%A3%BC%EC%B0%A8-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98%5D)
