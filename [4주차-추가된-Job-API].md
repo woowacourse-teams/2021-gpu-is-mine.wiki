@@ -1,3 +1,5 @@
+## Job 단일 조회
+
 [post] /api/jobs/{jobId}
 
 request   
@@ -14,6 +16,11 @@ response
 ```
 created with url
 ```
+
+<br>
+<br>
+
+## Server의 Job 목록 조회
 
 [get] /api/jobs?serverId={serverId} 
 
@@ -33,6 +40,11 @@ response
   ]
 }
 ```
+
+<br>
+<br>
+
+## Member의 Job 목록 조회
 
 [get] /api/members/me/jobs?memberId={memberId}
 
