@@ -65,6 +65,21 @@ response
 }
 ```
 
+<br>
+<br>
 
+## Server의 상태 조회
 
+[get] /api/labs/{labId}/gpus/{gpuServerId}/status
 
+request
+```
+```
+
+response
+```
+{
+  "on": true,
+  "working": true
+}
+```
