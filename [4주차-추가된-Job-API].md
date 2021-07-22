@@ -1,19 +1,28 @@
 [post] /api/jobs/{jobId}
 
-request
+request   
+```
 {
   "expectedTime": "string",
   "gpuServerId": 0,
   "metaData": "string",
   "name": "string"
 }
+```
 
-response : created
-
+response   
+```
+created with url
+```
 
 [get] /api/jobs?serverId={serverId} 
 
-response :
+request
+```
+```
+
+response
+```
 {
   "jobResponses": [
     {
@@ -23,11 +32,16 @@ response :
     }
   ]
 }
-
+```
 
 [get] /api/members/me/jobs?memberId={memberId}
 
+request
+```
+```
+
 response
+```
 {
   "jobResponses": [
     {
@@ -37,6 +51,7 @@ response
     }
   ]
 }
+```
 
 
 
