@@ -27,7 +27,7 @@ Welcome to 'GPU is mine'
 ### 5주차 (2021.07.26~08.01)
 - [[5주차 프론트회의]]
 - [[5주차 백엔드회의]]
-- [[5주차 공통회의]]
+- [[5주차 공통회의]](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/5%EC%A3%BC%EC%B0%A8-(2021.07.26~08.01)-%EA%B3%B5%ED%86%B5%ED%9D%AC%EC%9D%98)
 
 ### 4주차 (2021.07.19~07.25)
 - [[4주차 프론트회의]](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/%5B4%EC%A3%BC%EC%B0%A8-%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C%5D-210719~210725)
