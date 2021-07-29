@@ -15,6 +15,8 @@ Welcome to 'GPU is mine'
 - 7주차: 마갸
 
 ## Tech logs
+- [우리 프로젝트는 RESTful 할까요? - Self descriptive와 HATEOS / 대부분 못 지키고 있는 REST 제약조건](https://ecsimsw.tistory.com/entry/REST-API-Self-descriptive와-HATEOS-대부분-못-지키고-있는-제약조건)
+- [우리 팀이 flyway를 적용했으면 하는 이유](https://ecsimsw.tistory.com/entry/Flyway로-DB-Migration)
 - [서브 모듈 프로젝트에 적용하기 by 완태](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/서브-모듈-프로젝트에-적용하기-by-완태)
 - [배럴의 자바 코드 정적분석 checkstyle 도입하기](https://nauni.tistory.com/275) 
 - [배럴, 마갸의 JobQueue 기술 선택하기 - redis, rabbitMQ, kafka](https://nauni.tistory.com/274)
