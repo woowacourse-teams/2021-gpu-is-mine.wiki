@@ -1,9 +1,6 @@
-# 서브 모듈 프로젝트에 적용하기 by 완태
 
-2021-gpu-is-mine 레포를 `프로젝트`,
+> 2021-gpu-is-mine 레포를 `프로젝트`,
 private-configuration 레포를 `서브모듈`로 칭하겠습니다!
-
-___
 
 ## 프로젝트 clone 하기
 - `git clone 프로젝트.git` => 서브모듈의 내부는 empty
