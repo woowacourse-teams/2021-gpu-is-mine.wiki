@@ -15,6 +15,7 @@ Welcome to 'GPU is mine'
 - 7주차: 마갸
 
 ## Tech logs
+- [서브 모듈 프로젝트에 적용하기 by 완태](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/서브-모듈-프로젝트에-적용하기-by-완태)
 - [배럴의 자바 코드 정적분석 checkstyle 도입하기](https://nauni.tistory.com/275) 
 - [배럴, 마갸의 JobQueue 기술 선택하기 - redis, rabbitMQ, kafka](https://nauni.tistory.com/274)
 - [LazyInitializationException 처리하기](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/LazyInitializationException-%EC%B2%98%EB%A6%AC%ED%95%98%EA%B8%B0)   
