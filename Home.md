@@ -29,6 +29,8 @@ Welcome to 'GPU is mine'
 
 ## Our logs 
 
+### 6주차 (2021.08.09~08.15)    
+
 ### 5주차 (2021.07.26~08.01)
 - [[3차 데모데이 준비]](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/3%EC%B0%A8-%EB%8D%B0%EB%AA%A8%EB%8D%B0%EC%9D%B4-%EC%A4%80%EB%B9%84)
 - [[5주차 백엔드회의]](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/5%EC%A3%BC%EC%B0%A8-(2021.07.26~08.01)-%EB%B0%B1%EC%97%94%EB%93%9C-%ED%9A%8C%EC%9D%98)
