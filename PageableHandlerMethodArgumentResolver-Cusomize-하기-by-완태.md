@@ -56,7 +56,7 @@ public class SpringDataWebAutoConfiguration {
 
 `@ConditionalOnMissingBean`설정의 경우, 해담 Bean(`PageableHandlerMethodArgumentResolverCustomizer`) 생성되지 않게 되면 여기서 정의한 Bean이 BeanFactory에 생성되게끔 작업되어 있음. 
 
-`SpringDataWebProperties` 클래스 내부적으로 기본값이 설정되어 있고(하나의 Page의 크기 = 20) 이는 `@ConfigurationProperties("spring.data.web")`를 가르키고 있기 때문에, application-properties에 별도로 `spring.data.web.pageable.default-page-size=100`와 같은 설정을 추가해주면, 이 설정으로 정의가 됨.
+`SpringDataWebProperties` 클래스 내부적으로 기본값이 설정되어 있고(하나의 Page의 크기 = 20) 이는 `@ConfigurationProperties("spring.data.web")`를 가르키고 있기 때문에, application-properties에 별도로 `spring.data.web.pageable.default-page-size=100`와 같은 설정을 추가해주면, 이 설정으로 변경됨.
 
 
 ## CustomConfiguration 적용하기
