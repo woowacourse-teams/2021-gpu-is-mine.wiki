@@ -15,6 +15,7 @@ Welcome to 'GPU is mine'
 - 7주차: 마갸
 
 ## Tech logs
+- [PageableHandlerMethodArgumentResolver Cusomize 하기 by 완태](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/PageableHandlerMethodArgumentResolver-Cusomize-%ED%95%98%EA%B8%B0-by-%EC%99%84%ED%83%9C)
 - [젠킨스 jdk 11로 버전 업그레이드 해왔어요!!!](https://ecsimsw.tistory.com/entry/젠킨스-jdk-버전-11로-올리는-방법)
 - [코드의 악취를 확인해보자 - Sonarqube](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/Sonarqube-사용법)
 - [우리 프로젝트는 RESTful 할까요? - Self descriptive와 HATEOS / 대부분 못 지키고 있는 REST 제약조건](https://ecsimsw.tistory.com/entry/REST-API-Self-descriptive와-HATEOS-대부분-못-지키고-있는-제약조건)
