@@ -17,6 +17,9 @@ Pageable class를 가진 parameter가 왔을 때, resolveArgument Logic 실행.
 `PageableHandlerMethodArgumentResolverSupport` 클래스 내부에서 pageable 로직이 정의되어 있음.
 
 
+## @PageDefault Annotation으로 설정하기
+`PageableHandlerMethodArgumentResolverSupport`에 정의된 `getDefaultFromAnnotationOrFallback` 에서 @PageableDefault라는 어노테이션이 되었을 때, 그 설정으로 진행된다.
+
 ## Spring에서 Pageable의 기본 설정은 어떻게 되어있을까?
 
 Spring의 Auto-Congiration에서는 다음의 로직이 포함되어 있음
