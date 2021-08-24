@@ -6,6 +6,8 @@ Welcome to 'GPU is mine'
 [기능요구사항 21-07-12](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/%EA%B8%B0%EB%8A%A5%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EC%A0%95%EB%A6%AC(21-07-12))
 
 ## 주간 회의 담당
+
+### LEVEL 3
 - 1주차: 코기
 - 2주차: 콜린
 - 3주차: 배럴
@@ -13,6 +15,16 @@ Welcome to 'GPU is mine'
 - 5주차: 완태
 - 6주차: 에드
 - 7주차: 마갸
+
+### LEVEL 4
+
+- 1주차: 동동
+- 2주차: 배럴
+- 3주차: 완태
+- 4주차: 마갸
+- 5주차: 콜린
+- 6주차: 에드
+- 7주차: 코기
 
 ## Tech logs
 - [배럴, 완태의 Elastic Stack 적용기](https://nauni.tistory.com/283)
