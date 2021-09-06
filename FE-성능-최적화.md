@@ -46,14 +46,15 @@
 ![Screenshot_2021-09-06_16-10-01](https://user-images.githubusercontent.com/31029000/132175108-27620dd7-b755-4d25-a92b-2fe6ea7a7b2c.png)
 
 [Origin Shield](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/origin-shield.html?icmpid=docs_cf_help_panel)란 additional cache layer입니다.
-- Without Origin Shield vs With Origin Shield
-   - Without Origin Shield
-      ![Without Origin Shield](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/49891a35-9ef8-455a-84e3-1f96a3939b25/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210906%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210906T071806Z&X-Amz-Expires=86400&X-Amz-Signature=dc1ea5a2ac62b5681548a6606747210caea060ab0bdd50bca26d9e752c8694d0&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+| Without Origin Shield | With Origin Shield |
+|---|---|
+|<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/49891a35-9ef8-455a-84e3-1f96a3939b25/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210906%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210906T071806Z&X-Amz-Expires=86400&X-Amz-Signature=dc1ea5a2ac62b5681548a6606747210caea060ab0bdd50bca26d9e752c8694d0&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" width="100%" alt="Without Origin Shield" />|<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/a4771920-a9bf-4eec-b43f-ff33e9c0e006/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210906%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210906T071830Z&X-Amz-Expires=86400&X-Amz-Signature=f98cb6af654d11272b4079626e70a24c46a9df21cf389499d6ead5c0cc9a86f1&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" width="100%" alt="With Origin Shield" />|
 
-   - With Origin Shield
-      ![With Origin Shield](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/a4771920-a9bf-4eec-b43f-ff33e9c0e006/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210906%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210906T071830Z&X-Amz-Expires=86400&X-Amz-Signature=f98cb6af654d11272b4079626e70a24c46a9df21cf389499d6ead5c0cc9a86f1&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
-
-
+=> 눈에 띌만큼 LCP가 줄어들지는 아니함
+<div>
+<img alt="affected Origin Shield" width="70%" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/61754ea0-9b50-4aad-993d-fee68bfb73a4/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210906%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210906T074846Z&X-Amz-Expires=86400&X-Amz-Signature=97fb7e2689bf83e2ba6a422ed3b62cbefcedd483f01e0bd1c3bf54760089e6d5&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" />
+</div>
+https://www.webpagetest.org/result/210906_BiDcBZ_02a51d0581e955b04e00f68d72ac6d91/1/details/
 
 
 ## 용어 정리
