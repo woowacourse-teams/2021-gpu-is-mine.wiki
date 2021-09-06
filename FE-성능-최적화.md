@@ -36,8 +36,9 @@
 </details>
 
 ## 용어 정리
-1. Start Render [WebPageTest]: 화면에 그려진 픽셀을 실제로 볼 수 있는 시점 
-2. Document Complete [WebPageTest]: `onload` 이벤트 + 정적 이미지 로딩 완료 
+### WebPageTest
+1. `Start Render`: 화면에 그려진 픽셀을 실제로 볼 수 있는 시점 
+2. `Document Complete`: `onload` 이벤트 + 정적 이미지 로딩 완료 
 
 
 ## 참고
