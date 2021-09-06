@@ -37,7 +37,7 @@
 
 ## 용어 정리
 ### WebPageTest
-<img src="https://user-images.githubusercontent.com/46412689/132168214-270da7eb-0bd9-4ad1-bd1d-711b4aab264c.png" width=60% ></img>
+<img src="https://user-images.githubusercontent.com/46412689/132168214-270da7eb-0bd9-4ad1-bd1d-711b4aab264c.png" width=70%></img>
 1. `Start Render`: 화면에 그려진 픽셀을 실제로 볼 수 있는 시점 
 2. `Document Complete`: `onload` 이벤트 + 정적 이미지 로딩 완료 
 
