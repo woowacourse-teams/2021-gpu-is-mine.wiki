@@ -27,13 +27,18 @@
 - NotoSans Font 도입의 목적이 다르다. 디자인의 일관성을 위해서가 아니라, 브라우저에서 한국어가 지원되지 않은 경우에 대비해서 보내주는 것. 
 - Waterfall View 의 단어의 의미를 명확하게 이해(Start Render, Document Complete 등)
 
-
 <details>
 <summary> lighthouse</summary>
 
 ![_home_bigsaigon333_Downloads_dev gpuismine com-20210906T140358 html](https://user-images.githubusercontent.com/31029000/132164903-71af4ffb-958b-4bef-8274-e07174bbb4aa.png)
 
 </details>
+
+**개선방안** 
+- cloudfront `origin sheild` 설정 => `TTFB`의 시간 줄이기
+- non-blocking render 리소스 형태로 폰트 다운 변환
+- `main.bundle.js`의 번들 크기 줄이기 
+- `main.bundle.js`의 `cahce-control` 헤더 추가를 통한 캐싱 활용
 
 ## 용어 정리
 ### WebPageTest
