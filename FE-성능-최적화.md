@@ -1,3 +1,4 @@
+<!--
 ## 1. 성능 예산 세우기
 저희 서비스의 경우 다른 팀들과 달리 다소 폐쇄적인 성격을 가진 서비스입니다. 
 
@@ -8,18 +9,29 @@
 추가로 light house 툴을 활용하여 / 전반적인 성능 측정을 진행하였습니다.
 
 이미지와 같은 정적 리소스가 거의 없다. 정적 리소스는 JS파일 뿐이다. -> JS 번들 사이즈를 줄인다
-
+-->
 
 ## 1. 성능 분석
 
-### webpagetest.org
+### `/member/login`  
 
 <details>
-<summary>  `/member/login`  </summary>
+<summary>  webpagetest.org </summary>
 
 ![www webpagetest org_result_210906_BiDcQ2_afdfa4ea4f7ef56e5f084038aeba3477_1_details_](https://user-images.githubusercontent.com/31029000/132163553-aa080b1b-a85f-4e57-881f-a9e51f0d153e.png)
 
 </details>
 
+- LCP 3.x로 길다: why?
+- fonts.googleapi.com - css2 접속이 끝나야 document completed 가 된다 : fonts.googleapi.com 이 render-blocking resource 인 것 같다
+- NotoSans Font 도입의 목적이 다르다. 디자인의 일관성을 위해서가 아니라, 브라우저에서 한국어가 지원되지 않은 경우에 대비해서 보내주는 것. 
+- Waterfall View 의 단어의 의미를 명확하게 이해(Start Render, Document Complete 등)
 
+
+<details>
+<summary> lighthouse</summary>
+
+![_home_bigsaigon333_Downloads_dev gpuismine com-20210906T140358 html](https://user-images.githubusercontent.com/31029000/132164903-71af4ffb-958b-4bef-8274-e07174bbb4aa.png)
+
+</details>
 
