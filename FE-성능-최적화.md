@@ -69,8 +69,6 @@
 - index.html: `cache-control: public, s-maxage=31536000, max-age=0`
 - https://toss.tech/article/smart-web-service-cache
 
-
-
 ## 우리가 고민했던 문제들
 ### HTTP request 캐싱 관련 의문점
 + `main.bundle.js` 요청 헤더에 `no-cache` 옵션이 존재하는데, http 요청없이 브라우저 캐시(memory/disk)로 부터 데이터를 가져옴(TTFB = 0)
@@ -86,6 +84,10 @@
 + `브라우저 캐시`로 부터 받은 응답은 실제 요청에 대한 실제 응답인가?`chrome` vs `firefox`
    1. `chrome + Disable cache X`: `js`의 응답 date값은 항상 동일 => 기존 응답
    2. `firefox + Disable cache X`: `js`의 응답 date가 항상 다른 값 => 실제 응답
++ 참고자료
+  - chrome에서는 html 이 바뀌지 않았다면, 안에 포함된 css, js 는 바뀌지 않은 것으로 간주하여 캐시된 것을 사용한다
+  - firefox에서는 response header에 cache-control: immutable이 포함되어 있어야만 chrome과 동일하게 행동한다. 
+  - https://stackoverflow.com/questions/45829055/why-doesnt-chrome-re-validate-in-memory-cache-when-doing-a-normal-reload?noredirect=1&lq=1
 
 
 ## 용어 정리
