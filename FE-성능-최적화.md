@@ -42,7 +42,7 @@
 
 ## 2. 개선
 
-1. cloudfront `origin sheild` 설정 => `TTFB`의 시간 줄이기
+### 1. cloudfront `origin sheild` 설정 => `TTFB`의 시간 줄이기
 ![Screenshot_2021-09-06_16-10-01](https://user-images.githubusercontent.com/31029000/132175108-27620dd7-b755-4d25-a92b-2fe6ea7a7b2c.png)
 
 [Origin Shield](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/origin-shield.html?icmpid=docs_cf_help_panel)란 additional cache layer입니다.
@@ -57,7 +57,9 @@
 
 [Origin Shiled 적용 후 WebPageTest Detail](https://www.webpagetest.org/result/210906_BiDcBZ_02a51d0581e955b04e00f68d72ac6d91/1/details/)
 
-2. `main.bundle.js`의 `cache-control` 헤더 추가를 통한 캐싱 활용
+### 2. Response Header에 `cache-control` 추가
+
+1. `main.bundle.js`의 `cache-control` 헤더 추가를 통한 캐싱 활용
 - main.bundle.js: `cache-control: public, max-age=31536000, immutable`
 ![image](https://user-images.githubusercontent.com/46412689/132283524-3697b5d2-dcf0-42df-b1b6-b0a0d18ad928.png)
 
@@ -65,9 +67,14 @@
 빌드시에 main.bundle.js 파일명에 `[fullhash]`를 추가하였습니다. 
 ![main.\[fullhash\].js](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/625a5637-b0f8-4649-82c5-d03da8275c65/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210907%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210907T070326Z&X-Amz-Expires=86400&X-Amz-Signature=81b6422537d6c79b8719812e7fe478a634678c9e8fede923529eee907d8cb534&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
 
-3. `index.html`에 `cache-control` 헤더 추가를 통한 캐싱 활용
+2. `index.html`에 `cache-control` 헤더 추가를 통한 캐싱 활용
 - index.html: `cache-control: public, s-maxage=31536000, max-age=0`
 - https://toss.tech/article/smart-web-service-cache
+
+### 3. font 를 non-render-blocking resource로 변경
+
+
+
 
 ## 우리가 고민했던 문제들
 ### HTTP request 캐싱 관련 의문점
