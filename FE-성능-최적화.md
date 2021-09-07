@@ -57,8 +57,16 @@
 
 [Origin Shiled 적용 후 WebPageTest Detail](https://www.webpagetest.org/result/210906_BiDcBZ_02a51d0581e955b04e00f68d72ac6d91/1/details/)
 
-2. `main.bundle.js`의 `cahce-control` 헤더 추가를 통한 캐싱 활용
+2. `main.bundle.js`의 `cache-control` 헤더 추가를 통한 캐싱 활용
 ![image](https://user-images.githubusercontent.com/46412689/132283524-3697b5d2-dcf0-42df-b1b6-b0a0d18ad928.png)
+
+`main.bundle.js`의 내용이 변경될 경우, html에서 최신의 main.bundle.js 를 불러오게 하기 위하여, 
+빌드시에 main.bundle.js 파일명에 `[fullhash]`를 추가하였습니다. 
+![main.\[fullhash\].js](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/625a5637-b0f8-4649-82c5-d03da8275c65/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210907%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210907T070326Z&X-Amz-Expires=86400&X-Amz-Signature=81b6422537d6c79b8719812e7fe478a634678c9e8fede923529eee907d8cb534&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+
+3. `index.html`에 `cache-control` 헤더 추가를 통한 캐싱 활용
+
+
 
 ## 우리가 고민했던 문제들
 ### HTTP request 캐싱 관련 의문점
@@ -75,6 +83,7 @@
 + `브라우저 캐시`로 부터 받은 응답은 실제 요청에 대한 실제 응답인가?`chrome` vs `firefox`
    1. `chrome + Disable cache X`: `js`의 응답 date값은 항상 동일 => 기존 응답
    2. `firefox + Disable cache X`: `js`의 응답 date가 항상 다른 값 => 실제 응답
+
 
 ## 용어 정리
 ### WebPageTest
