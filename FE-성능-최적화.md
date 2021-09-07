@@ -60,9 +60,21 @@
 2. `main.bundle.js`의 `cahce-control` 헤더 추가를 통한 캐싱 활용
 ![image](https://user-images.githubusercontent.com/46412689/132283524-3697b5d2-dcf0-42df-b1b6-b0a0d18ad928.png)
 
-## 우리가 마주했던 문제들
-1. 요청 헤더에 `no-cache` 옵션이 존재하는데, `main.bundle.js`파일은
-
+## 우리가 고민했던 문제들
+### HTTP request 캐싱 관련 의문점
++ `main.bundle.js` 요청 헤더에 `no-cache` 옵션이 존재하는데, http 요청없이 브라우저 캐시(memory/disk)로 부터 데이터를 가져옴(TTFB = 0)
++ 크롬 개발자 도구에 `Disable cache` 옵션을 줄 경우 모든 요청 헤더에 `no-cache`가 포함됨.
++ http 요청 타겟을 `js`가 아닌 `index.html`에 주목을 했어야함.
+  (in chrome)
+  1. Disable cache: `ON` => 캐싱 X
+     + 최초 요청에 대한 html 응답 200 / js 응답 200
+     + 재요청에 대한 응답 200 / js 응답 200
+  2. Disable cache: `OFF` => 캐싱 O
+     + 최초 요청에 대한 html 응답 200 / js 응답 200
+     + 재요청에 대한 html 응답 304(network) / js 응답 200 (in memory)
++ `브라우저 캐시`로 부터 받은 응답은 실제 요청에 대한 실제 응답인가?`chrome` vs `firefox`
+   1. `chrome + Disable cache X`: `js`의 응답 date값은 항상 동일 => 기존 응답
+   2. `firefox + Disable cache X`: `js`의 응답 date가 항상 다른 값 => 실제 응답
 
 ## 용어 정리
 ### WebPageTest
