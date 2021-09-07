@@ -71,8 +71,16 @@
 - index.html: `cache-control: public, s-maxage=31536000, max-age=0`
 - https://toss.tech/article/smart-web-service-cache
 
-### 3. font 를 non-render-blocking resource로 변경
+3. Cache-control 헤더 추가 한 뒤의 webpagetest.org 결과
+- LCP의 큰 차이가 없다: cache-control 설정을 하나도 안해두어도, 브라우져가 자체적으로 캐싱을 하기 때문에, 속도면에서는 큰 차이가 없는 것으로 생각된다. 
+ 다만, lighthouse로 검사시에는 정적 자산에 대한 max-age 설정을 보기 때문에 의미가 있다고 생각됨
+- Repeat View 의 LCP 가 증가하였다: index.html 은 브라우져에서 캐시를 하지 않고 항상 캐시 서버(CloudFront)에서 검증을 하게 하였기 때문이다.
 
+https://www.webpagetest.org/result/210907_AiDc2V_eca9d8e32ec8d8f5125558f3ba40dc01/
+
+![after-cache-control](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/2b9e3cea-1474-45e7-b27e-892d4263ece2/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210907%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210907T075425Z&X-Amz-Expires=86400&X-Amz-Signature=cec3796650226f1b9f01ce76d8b32b3366d79e1cba107ba402b76c449f3c7274&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+
+### 3. font 를 non-render-blocking resource로 변경
 
 
 
@@ -97,6 +105,7 @@
   - chrome에서는 html 이 바뀌지 않았다면, 안에 포함된 css, js 는 바뀌지 않은 것으로 간주하여 캐시된 것을 사용한다
   - firefox에서는 response header에 cache-control: immutable이 포함되어 있어야만 chrome과 동일하게 행동한다. 
   - https://stackoverflow.com/questions/45829055/why-doesnt-chrome-re-validate-in-memory-cache-when-doing-a-normal-reload?noredirect=1&lq=1
+
 
 
 ## 용어 정리
