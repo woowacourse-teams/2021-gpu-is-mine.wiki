@@ -76,9 +76,11 @@
 + http 요청 타겟을 `js`가 아닌 `index.html`에 주목을 했어야함.
   (in chrome)
   1. Disable cache: `ON` => 캐싱 X
+     + 요청 헤더 `cache-control: no-cache`
      + 최초 요청에 대한 html 응답 200 / js 응답 200
      + 재요청에 대한 응답 200 / js 응답 200
   2. Disable cache: `OFF` => 캐싱 O
+     + 요청 헤더 `cache-control: max-age=0`
      + 최초 요청에 대한 html 응답 200 / js 응답 200
      + 재요청에 대한 html 응답 304(network) / js 응답 200 (in memory)
 + `브라우저 캐시`로 부터 받은 응답은 실제 요청에 대한 실제 응답인가?`chrome` vs `firefox`
