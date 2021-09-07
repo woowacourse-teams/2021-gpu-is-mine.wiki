@@ -57,13 +57,21 @@
 
 [Origin Shiled 적용 후 WebPageTest Detail](https://www.webpagetest.org/result/210906_BiDcBZ_02a51d0581e955b04e00f68d72ac6d91/1/details/)
 
+2. `main.bundle.js`의 `cahce-control` 헤더 추가를 통한 캐싱 활용
+![image](https://user-images.githubusercontent.com/46412689/132283524-3697b5d2-dcf0-42df-b1b6-b0a0d18ad928.png)
+
+## 우리가 마주했던 문제들
+1. 요청 헤더에 `no-cache` 옵션이 존재하는데, `main.bundle.js`파일은
+
+
 ## 용어 정리
 ### WebPageTest
 <img src="https://user-images.githubusercontent.com/46412689/132168214-270da7eb-0bd9-4ad1-bd1d-711b4aab264c.png" width=70% height=70%></img>
 1. `Start Render`: 화면에 그려진 픽셀을 실제로 볼 수 있는 시점 
 2. `Document Complete`: `onload` 이벤트 + 정적 이미지 로딩 완료 
 
-
+## 해결되지 않은 궁금증
+1. 크롬 개발자 도구 `Disable cache` ON -> OFF : `main.bundle.js`파일에 항상 request 헤더에 no-cache 옵션이 남아있음.
 
 ## 참고
 https://nooshu.com/blog/2019/10/02/how-to-read-a-wpt-waterfall-chart/
