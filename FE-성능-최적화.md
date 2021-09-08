@@ -83,30 +83,31 @@ https://www.webpagetest.org/result/210907_AiDc2V_eca9d8e32ec8d8f5125558f3ba40dc0
 ### 3. font 를 non-render-blocking resource로 변경
 1. 기본적으로 CSS는 render blocking resource이다.
 By default, CSS is treated as a render blocking resource.
-https://developers.google.com/web/fundamentals/performance/critical-rendering-path/render-blocking-css
+- https://developers.google.com/web/fundamentals/performance/critical-rendering-path/render-blocking-css
 
 2. head 태그 내의 inline style 태그도 당연히 render-blocking resource이다.
-https://web.dev/render-blocking-resources/?utm_source=lighthouse&utm_medium=devtools#how-to-eliminate-render-blocking-stylesheets
+- https://web.dev/render-blocking-resources/?utm_source=lighthouse&utm_medium=devtools#how-to-eliminate-render-blocking-stylesheets
 
 3. inline style 태그내에 @import 가 있다면 파일 다운로드는 비동기적으로 수행되지만, 이를 다 다운받을 때까지 render는 blocking 된다.
 
 Q1. Link 태그라서 render blocking 인가? stylesheet 라서 render blocking 인가? -> stylesheet인거 같은데..? 근거 필요함
-근거: https://web.dev/render-blocking-resources/?utm_source=lighthouse&utm_medium=devtools#which-urls-get-flagged-as-render-blocking-resources
+근거:
+- https://web.dev/render-blocking-resources/?utm_source=lighthouse&utm_medium=devtools#which-urls-get-flagged-as-render-blocking-resources
 Q2. DOM, CSSOM 이 다 완성되고 나서 Render Tree가 완성되어야지만 Layout, Paint, Composite 을 수행하는건가?
 네트워크를 통해 DOM, CSSOM이 변경되는 경우에는 언제 render가 되는것인가?
 브라우져는 render를 점진적으로 한다?
-https://d2.naver.com/helloworld/59361
+- https://d2.naver.com/helloworld/59361
 
 Q3. `link rel="preload" as="style" href="...css"` 는 왜 non render blocking 이 되는것인가?
 preload는 그냥 link 보다 더 우선순위가 높아서 반드시 가져와야 한다. 그런데 비동기로 가져오는 것인가???? 
 
 - lighthouse 돌려보면 에러 하나 줄어드는 것이 확실히 보인다
-https://web.dev/render-blocking-resources/?utm_source=lighthouse&utm_medium=devtools#which-urls-get-flagged-as-render-blocking-resources
-https://web.dev/defer-non-critical-css/
-https://web.dev/preload-critical-assets/
-https://developer.mozilla.org/en-US/docs/Web/HTML/Link_types/preload
-https://beomy.github.io/tech/browser/preload-preconnect-prefetch/
-https://beomy.github.io/tech/browser/critical-rendering-path/
+- https://web.dev/render-blocking-resources/?utm_source=lighthouse&utm_medium=devtools#which-urls-get-flagged-as-render-blocking-resources
+- https://web.dev/defer-non-critical-css/
+- https://web.dev/preload-critical-assets/
+- https://developer.mozilla.org/en-US/docs/Web/HTML/Link_types/preload
+- https://beomy.github.io/tech/browser/preload-preconnect-prefetch/
+- https://beomy.github.io/tech/browser/critical-rendering-path/
 
 4. webpageTest 결과 LCP 0.8s 감소
 
