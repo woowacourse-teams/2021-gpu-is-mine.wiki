@@ -123,6 +123,22 @@ https://www.webpagetest.org/result/210907_BiDc7Y_91406eb153b07e7b75a97c6bc809e48
 <img width="100%" src="
 https://s3.us-west-2.amazonaws.com/secure.notion-static.com/2f4b9813-2468-45e6-9d50-371fc5836c1b/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210908%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210908T033211Z&X-Amz-Expires=86400&X-Amz-Signature=48daf015c7bcd08c1ba2c4f98d499d2261bc65431ad54f1d6121e30159128a1d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" alt="after-suspense" />
 
+2. `History.js` 가 차지하는 번들 사이즈가 크다. (28.05Kb)
+
+- 현재 History.js 는 테스트 파일에서만 사용하고 있는데, 번들에도 포함되고 있다.
+react-router-dom 에서 사용하기 때문에 번들에 포함되는지 확인이 필요하다.
+
+-> History.js 를 삭제한 후 번들링을 해본 결과, Type 때문에 제대로 되지 않는다.
+react-router-dom@5.2.0 내부에서 history.js 에 대한 의존성을 가지고 있어서, history.js 를 devDependencies 에 넣는 것과 무관하게 번들에 포함되게 되어있다.
+https://bundlephobia.com/package/react-router-dom@5.2.0
+
+react-router-dom@6.0.0-beta.0 에서는 history.js 에 대한 의존성이 없어 번들 사이즈가 줄어들 수 있다. 
+https://bundlephobia.com/package/react-router-dom@6.0.0-beta.0
+
+하지만 history.js가 전체 번들에서 차지하는 사이즈가 28.05Kb로 유의미하게 크지 않으므로  일단 PASS)
+
+3.
+
 
 ## 우리가 고민했던 문제들
 ### HTTP request 캐싱 관련 의문점
