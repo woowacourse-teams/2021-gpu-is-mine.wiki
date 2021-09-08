@@ -163,6 +163,11 @@ https://webpack.js.org/plugins/split-chunks-plugin/#optimizationsplitchunks
 
 https://www.webpagetest.org/result/210908_BiDc9E_4950f7342431ea5450af9e02e9854b48/1/details/
 
+
+## 4. BUGFIX: font preload 후 onload 때 rel 을 stylesheet로 바꾸어야 한다.
+preload 는 단순히 network 요청을 빨리 하는 것이고, load되었을 때 할 작업을 명시해줘야 한다.
+따라서 stylesheet 로 속성을 변경해주지 않으면 css로서의 파싱, 실행이 되지 않는다. 
+
 ## 우리가 고민했던 문제들
 ### HTTP request 캐싱 관련 의문점
 + `main.bundle.js` 요청 헤더에 `no-cache` 옵션이 존재하는데, http 요청없이 브라우저 캐시(memory/disk)로 부터 데이터를 가져옴(TTFB = 0)
