@@ -118,6 +118,12 @@ https://www.webpagetest.org/result/210907_BiDc7Y_91406eb153b07e7b75a97c6bc809e48
 1. chart.js 가 차지하는 번들 사이즈가 크다 -> chart.js 를 별도의 청크로 분리하고, 이를 동적으로 import 한다.
 <img width="100%" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/5376cf2d-1d2e-4840-8b1f-46590773c339/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210908%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210908T023223Z&X-Amz-Expires=86400&X-Amz-Signature=dcc64afd4f2772aca69850eebe9d9f3469f2383de274d805ad1d8eff838cf890&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" />
 
+- tsconfig.json 설정 (https://thesoftwaresimpleton.com/blog/2019/03/15/ts-code-splitting)
+- package.json 에서 sideEffects: true 설정
+  https://webpack.js.org/guides/tree-shaking/#mark-the-file-as-side-effect-free
+- JobDetailGraphChart Component 에서 Chart 를 lazy loading (https://reactjs.org/docs/code-splitting.html)
+(/* webpackPrefetch */ 관련 reference: https://medium.com/webpack/link-rel-prefetch-preload-in-webpack-51a52358f84c)
+
 => Chart 컴포넌트를 별도의 청크로 분리한 후 React.lazy, React.Suspense 를 이용하여 동적으로 import 한다
 
 <img width="100%" src="
