@@ -135,6 +135,8 @@ https://bundlephobia.com/package/react-router-dom@5.2.0
 react-router-dom@6.0.0-beta.0 에서는 history.js 에 대한 의존성이 없어 번들 사이즈가 줄어들 수 있다. 
 https://bundlephobia.com/package/react-router-dom@6.0.0-beta.0
 
+https://reacttraining.com/blog/react-router-v6-pre/
+
 하지만 history.js가 전체 번들에서 차지하는 사이즈가 28.05Kb로 유의미하게 크지 않으므로  일단 PASS)
 
 3.
