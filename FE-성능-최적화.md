@@ -145,7 +145,13 @@ https://reacttraining.com/blog/react-router-v6-pre/
 
 하지만 history.js가 전체 번들에서 차지하는 사이즈가 28.05Kb로 유의미하게 크지 않으므로  일단 PASS)
 
-3.
+3. 외부 패키지를 별도 청크로 분리한다.
+react, react-dom, styled-components 등의 외부 패키지를 별도 청크로 분리한다.
+webpack의 optimization.splitChunks로 대응한다.
+default 옵션을 사용하되, chunk대상만 all로 수정한다
+https://webpack.js.org/plugins/split-chunks-plugin/#optimizationsplitchunks
+
+<img width="100%" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/8ce40550-d373-40cf-8d62-5376c1cad61d/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210908%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210908T070039Z&X-Amz-Expires=86400&X-Amz-Signature=2ca255976c4c82e6e5e7073e0d03a8ae0d5dd14a9d941b5f7a9a12cbe44ca356&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" />
 
 
 ## 우리가 고민했던 문제들
