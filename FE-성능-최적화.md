@@ -170,7 +170,12 @@ https://reacttraining.com/blog/react-router-v6-pre/
   - firefox에서는 response header에 cache-control: immutable이 포함되어 있어야만 chrome과 동일하게 행동한다. 
   - https://stackoverflow.com/questions/45829055/why-doesnt-chrome-re-validate-in-memory-cache-when-doing-a-normal-reload?noredirect=1&lq=1
 
-
+### react-is
+- react-is 가 왜 dependencies 에 포함되어 있는가? yarn berry 설치시 이슈가 있었다.
+- react-is 는 styled-components의 peerDependencies 이고, peerDependencies는 설치시에 부모(사용하는 측)에서 dependencies를 주입해줘야 한다.(설치해야한다)
+yarn classic을 쓸 때는 별다른 일 없이 잘 사용하고 있었다. (아마도 유령 hoisiting 에 의하여 사용가능했던 것이 아닐까...)
+그러나 yarn berry의 엄격한 의존성 정책으로 인해 명시적으로 dependencies에 추가해주어야 했다.
+- https://github.com/yarnpkg/berry/issues/966
 
 ## 용어 정리
 ### WebPageTest
