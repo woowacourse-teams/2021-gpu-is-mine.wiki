@@ -113,6 +113,11 @@ https://beomy.github.io/tech/browser/critical-rendering-path/
 https://www.webpagetest.org/result/210907_BiDc7Y_91406eb153b07e7b75a97c6bc809e488/
 ![preload-link](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/1d548832-d981-47b5-bdea-c9b4202452fe/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210907%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210907T092410Z&X-Amz-Expires=86400&X-Amz-Signature=82f3e15869a9f0e48d2b095d5dd5198ad344e9c0d118ce93378975c3643acf78&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
 
+### 3. Code Splitting을 통한 JS 번들 사이즈 최적화
+
+1. chart.js 가 차지하는 번들 사이즈가 크다 -> chart.js 를 별도의 청크로 분리하고, 이를 동적으로 import 한다.
+<img width="100%" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/5376cf2d-1d2e-4840-8b1f-46590773c339/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210908%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210908T023223Z&X-Amz-Expires=86400&X-Amz-Signature=dcc64afd4f2772aca69850eebe9d9f3469f2383de274d805ad1d8eff838cf890&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" />
+
 
 ## 우리가 고민했던 문제들
 ### HTTP request 캐싱 관련 의문점
