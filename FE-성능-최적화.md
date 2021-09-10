@@ -13,7 +13,7 @@
 
 ## 1. 성능 분석
 
-### `/member/login`  
+### 시작 페이지 `/member/login`  
 
 <details>
 <summary>  webpagetest.org </summary>
@@ -205,6 +205,9 @@ yarn classic을 쓸 때는 별다른 일 없이 잘 사용하고 있었다. (아
 
 ## 해결되지 않은 궁금증
 1. 크롬 개발자 도구 `Disable cache` ON -> OFF : `main.bundle.js`파일에 항상 request 헤더에 no-cache 옵션이 남아있음.
+
+## 요약 정리
+https://rattle-king-c48.notion.site/GPU-IS-MINE-089cf77a60764695972a6644f1fb1194
 
 ## 참고
 https://nooshu.com/blog/2019/10/02/how-to-read-a-wpt-waterfall-chart/
