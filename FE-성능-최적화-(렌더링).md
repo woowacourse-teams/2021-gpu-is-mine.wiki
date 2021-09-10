@@ -30,6 +30,16 @@
 
 ### 2. windowing libraries를 도입한다
 https://reactjs.org/docs/optimizing-performance.html#virtualize-long-lists
+- windowing 이란?
+
+- windowing library를 사용하므로, 전체 logs의 개수는 중요하지 않게 되어, 다시 6100개로 복구하였다.
+
+- 적용결과: TBT가 210ms 으로 감소. long main thread tasks의 수도 많이 감소하였다. 
+
+![](https://imgur.com/r1jHxTE.png)
+
+![](https://imgur.com/MVpBhAK.png)
+
 
 ### 3. logs, logs-graph 응답을 gzip 등으로 압축하여 전송한다
 
