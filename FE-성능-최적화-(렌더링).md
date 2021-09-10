@@ -34,11 +34,13 @@ https://reactjs.org/docs/optimizing-performance.html#virtualize-long-lists
 
 - windowing library를 사용하므로, 전체 logs의 개수는 중요하지 않게 되어, 다시 6100개로 복구하였다.
 
-- 적용결과: TBT가 210ms 으로 감소. long main thread tasks의 수도 많이 감소하였다. 
+- 적용결과: TBT가 210ms ~ 400ms. 전체 main thread tasks의 수는 감소하지 않은 것 같다. style&layout 의 시간은 확실히 감소함
 
 ![](https://imgur.com/r1jHxTE.png)
 
 ![](https://imgur.com/MVpBhAK.png)
+
+
 
 
 ### 3. logs, logs-graph 응답을 gzip 등으로 압축하여 전송한다
@@ -48,7 +50,7 @@ https://reactjs.org/docs/optimizing-performance.html#virtualize-long-lists
 log의 업데이트 주기를 관찰하여, 업데이트 주기 이내에 동일한 요청이 오는 경우 브라우져 캐시를 사용하게끔 max-age 값을 추가한다
 
 
-
+※ 완료된 Job도 로그 콘솔을 보여줘야 하는가?
 
 ※ TBT: FCP ~ TTI 사이에 발생하는 모든 task중 실행시간이 50ms 를 초과하는 task의 합계
 실행시간이 50ms를 초과하면 User Interaction(mouse click 등)이 block 된다고 간주함
