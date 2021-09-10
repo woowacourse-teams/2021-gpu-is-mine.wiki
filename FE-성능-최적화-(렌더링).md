@@ -17,11 +17,16 @@
 배열의 한 요소가 하나의 pre 요소에 해당하게끔 수정하여, DOMElement를 100개로 줄였다. 
 개행 이슈는 CSS 해결. `white-space: break-spaces`
 
+- 참고자료: https://web.dev/dom-size/?utm_source=lighthouse&utm_medium=devtools
+
+
 - 적용후 Lighthouse 결과(local환경이므로 TBT 결과만 참고)
   
 ![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/aeee192c-cf91-4325-b0fd-9c0e668b9917/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210910%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210910T082334Z&X-Amz-Expires=86400&X-Amz-Signature=9b1a60c4caf994f6cbd95056e916b9e803ddb5957730287438ebaf12b4f2ef0e&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![](https://imgur.com/WbpNavO.png)
 
-- https://web.dev/dom-size/?utm_source=lighthouse&utm_medium=devtools
+-> 여전히 Main Thread가 하는 일은 많다!
+
 
 ### 2. windowing libraries를 도입한다
 https://reactjs.org/docs/optimizing-performance.html#virtualize-long-lists
