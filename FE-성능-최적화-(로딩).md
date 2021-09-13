@@ -39,7 +39,7 @@
 
 => 눈에 띌만큼 LCP가 줄어들지는 아니함
 <div>
-<img alt="affected Origin Shield" width="70%" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/61754ea0-9b50-4aad-993d-fee68bfb73a4/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210906%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210906T074846Z&X-Amz-Expires=86400&X-Amz-Signature=97fb7e2689bf83e2ba6a422ed3b62cbefcedd483f01e0bd1c3bf54760089e6d5&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" />
+<img alt="affected Origin Shield" width="70%" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/3e346b41-7311-496a-87de-75c1b1880784/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210913%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210913T043459Z&X-Amz-Expires=86400&X-Amz-Signature=4085c5004760cf9b405d81a8501cdcdfe9c8aa460d927e19c644aebcfbc6b419&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" />
 </div>
 
 [Origin Shiled 적용 후 WebPageTest Detail](https://www.webpagetest.org/result/210906_BiDcBZ_02a51d0581e955b04e00f68d72ac6d91/1/details/)
