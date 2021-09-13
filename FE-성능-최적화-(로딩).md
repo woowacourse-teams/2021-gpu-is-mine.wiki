@@ -1,4 +1,4 @@
-<!--
+# <!--
 ## 1. 성능 예산 세우기
 저희 서비스의 경우 다른 팀들과 달리 다소 폐쇄적인 성격을 가진 서비스입니다. 
 
@@ -48,7 +48,7 @@
 [Origin Shield](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/origin-shield.html?icmpid=docs_cf_help_panel)란 additional cache layer입니다.
 | Without Origin Shield | With Origin Shield |
 |---|---|
-|<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/49891a35-9ef8-455a-84e3-1f96a3939b25/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210906%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210906T071806Z&X-Amz-Expires=86400&X-Amz-Signature=dc1ea5a2ac62b5681548a6606747210caea060ab0bdd50bca26d9e752c8694d0&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" width="100%" alt="Without Origin Shield" />|<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/a4771920-a9bf-4eec-b43f-ff33e9c0e006/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210906%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210906T071830Z&X-Amz-Expires=86400&X-Amz-Signature=f98cb6af654d11272b4079626e70a24c46a9df21cf389499d6ead5c0cc9a86f1&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" width="100%" alt="With Origin Shield" />|
+|<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/f79f65c4-6e76-44df-b924-1efa9378e2ff/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210913%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210913T043411Z&X-Amz-Expires=86400&X-Amz-Signature=ea0742d71dd4db23c20172306eb176f536660d1a9304196327fae1ba2359d688&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" width="100%" alt="With Origin Shield" />|
 
 => 눈에 띌만큼 LCP가 줄어들지는 아니함
 <div>
