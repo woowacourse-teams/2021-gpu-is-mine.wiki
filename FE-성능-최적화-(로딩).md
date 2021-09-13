@@ -35,7 +35,7 @@
 [Origin Shield](https://docs.aws.amazon.com/AmazonCloudFront/latest/DeveloperGuide/origin-shield.html?icmpid=docs_cf_help_panel)란 additional cache layer입니다.
 | Without Origin Shield | With Origin Shield |
 |---|---|
-|<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/f79f65c4-6e76-44df-b924-1efa9378e2ff/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210913%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210913T043411Z&X-Amz-Expires=86400&X-Amz-Signature=ea0742d71dd4db23c20172306eb176f536660d1a9304196327fae1ba2359d688&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" width="100%" alt="With Origin Shield" />|
+|<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/f79f65c4-6e76-44df-b924-1efa9378e2ff/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210913%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210913T043411Z&X-Amz-Expires=86400&X-Amz-Signature=ea0742d71dd4db23c20172306eb176f536660d1a9304196327fae1ba2359d688&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" width="100%" alt="With Origin Shield" />|<img src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/3e346b41-7311-496a-87de-75c1b1880784/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210913%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210913T043459Z&X-Amz-Expires=86400&X-Amz-Signature=4085c5004760cf9b405d81a8501cdcdfe9c8aa460d927e19c644aebcfbc6b419&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" width="100%" alt="With Origin Shield" />|
 
 => 눈에 띌만큼 LCP가 줄어들지는 아니함
 <div>
