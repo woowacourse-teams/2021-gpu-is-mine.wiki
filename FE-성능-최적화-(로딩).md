@@ -145,7 +145,7 @@ https://webpack.js.org/plugins/split-chunks-plugin/#optimizationsplitchunks
 
 <img width="100%" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/b2f85f10-0c20-4c67-9009-6d7e1b06c395/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210908%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210908T075604Z&X-Amz-Expires=86400&X-Amz-Signature=a79a2732607614762b5436d49e586e6123bb5e5bb795b07cccf898c298c88cd6&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" />
 
-<img width="100%" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/0f685c6b-b931-4e93-9770-429a7a56ca8a/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210908%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210908T075651Z&X-Amz-Expires=86400&X-Amz-Signature=fc80dd9434d8f61f9a26aae01970c371ac53213aa5ff0eceaa12dda88ceaa640&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" />
+<img width="100%" src="https://imgur.com/CcNm3eU.png" />
 
 
 https://www.webpagetest.org/result/210908_BiDc9E_4950f7342431ea5450af9e02e9854b48/1/details/
