@@ -99,7 +99,7 @@ preload는 그냥 link 보다 더 우선순위가 높아서 반드시 가져와�
 4. webpageTest 결과 LCP 0.8s 감소
 
 https://www.webpagetest.org/result/210907_BiDc7Y_91406eb153b07e7b75a97c6bc809e488/
-![preload-link](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/1d548832-d981-47b5-bdea-c9b4202452fe/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210907%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210907T092410Z&X-Amz-Expires=86400&X-Amz-Signature=82f3e15869a9f0e48d2b095d5dd5198ad344e9c0d118ce93378975c3643acf78&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![preload-link](https://imgur.com/nVOAhGk.png)
 
 ### 3. Code Splitting을 통한 JS 번들 사이즈 최적화
 
