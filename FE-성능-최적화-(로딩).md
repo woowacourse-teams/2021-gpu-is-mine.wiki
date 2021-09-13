@@ -104,7 +104,7 @@ https://www.webpagetest.org/result/210907_BiDc7Y_91406eb153b07e7b75a97c6bc809e48
 ### 3. Code Splitting을 통한 JS 번들 사이즈 최적화
 
 1. chart.js 가 차지하는 번들 사이즈가 크다 -> chart.js 를 별도의 청크로 분리하고, 이를 동적으로 import 한다.
-<img width="100%" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/5376cf2d-1d2e-4840-8b1f-46590773c339/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210908%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210908T023223Z&X-Amz-Expires=86400&X-Amz-Signature=dcc64afd4f2772aca69850eebe9d9f3469f2383de274d805ad1d8eff838cf890&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" />
+<img width="100%" src="https://user-images.githubusercontent.com/31029000/133025469-9f2a0e6a-8a89-4be0-9153-b16817805cb8.png" />
 
 - tsconfig.json 설정 (https://thesoftwaresimpleton.com/blog/2019/03/15/ts-code-splitting)
 - package.json 에서 sideEffects: true 설정
