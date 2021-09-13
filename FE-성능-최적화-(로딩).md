@@ -138,11 +138,11 @@ webpack의 optimization.splitChunks로 대응한다.
 default 옵션을 사용하되, chunk대상만 all로 수정한다
 https://webpack.js.org/plugins/split-chunks-plugin/#optimizationsplitchunks
 
-<img width="100%" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/8ce40550-d373-40cf-8d62-5376c1cad61d/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210908%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210908T070039Z&X-Amz-Expires=86400&X-Amz-Signature=2ca255976c4c82e6e5e7073e0d03a8ae0d5dd14a9d941b5f7a9a12cbe44ca356&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" />
+<img width="100%" src="https://user-images.githubusercontent.com/31029000/133025338-08a8a664-4e20-4503-b676-d0f2f6cb2b2d.png" />
 
 => 최종 결과 LCP 1.78s 로 감소
 
-<img width="100%" src="https://s3.us-west-2.amazonaws.com/secure.notion-static.com/b2f85f10-0c20-4c67-9009-6d7e1b06c395/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210908%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210908T075604Z&X-Amz-Expires=86400&X-Amz-Signature=a79a2732607614762b5436d49e586e6123bb5e5bb795b07cccf898c298c88cd6&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" />
+<img width="100%" src="https://user-images.githubusercontent.com/31029000/133025357-ca8cf30b-fdfb-4df9-9fbf-e10d3cf93ab1.png" />
 
 <img width="100%" src="https://imgur.com/CcNm3eU.png" />
 
