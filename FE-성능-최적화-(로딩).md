@@ -52,7 +52,7 @@
 
 `main.bundle.js`의 내용이 변경될 경우, html에서 최신의 main.bundle.js 를 불러오게 하기 위하여, 
 빌드시에 main.bundle.js 파일명에 `[fullhash]`를 추가하였습니다. 
-![main.\[fullhash\].js](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/625a5637-b0f8-4649-82c5-d03da8275c65/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210907%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210907T070326Z&X-Amz-Expires=86400&X-Amz-Signature=81b6422537d6c79b8719812e7fe478a634678c9e8fede923529eee907d8cb534&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![main.\[fullhash\].js](https://user-images.githubusercontent.com/31029000/133025128-0c96c798-eaa3-4121-926f-92bdafe161ed.png)
 
 2. `index.html`에 `cache-control` 헤더 추가를 통한 캐싱 활용
 - index.html: `cache-control: public, s-maxage=31536000, max-age=0`
