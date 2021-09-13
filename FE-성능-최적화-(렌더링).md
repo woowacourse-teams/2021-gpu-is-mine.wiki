@@ -1,6 +1,8 @@
 ## 1. 현재 상황 분석
-![lighthouse-overview](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/91ce4634-46da-4e48-8f72-1d5097aa2db4/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210910%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210910T075631Z&X-Amz-Expires=86400&X-Amz-Signature=8adc4890f0beb018c4d81ae259636a9dbc0d9cf56a20ab9be36ebe1389e61ec0&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
-![Lighthouse](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/be217b3c-5e98-4066-af1c-92d8c5de5d26/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210910%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210910T075531Z&X-Amz-Expires=86400&X-Amz-Signature=b2567c1e8f6809943d853a092c5c5169b4cc91150f6ed1d44c9d5d0abfba75a9&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![image](https://user-images.githubusercontent.com/31029000/133024787-d1b86914-2096-467a-8c94-6a44f8a339b0.png)
+
+![image](https://user-images.githubusercontent.com/31029000/133024801-052da5cd-21ac-4cd0-b44b-1738f806c53f.png)
+
 
 ### 1. TBT 가 높다: 1060ms
 - DOMElement가 약 6100개여서, Script Evaluation, Style & Layout, Rendering, Garbage Collection 등 Main Thread가 할 일이 너무 많다.
@@ -8,7 +10,8 @@
 ### 2. BE 서버로부터 받아오는 logs, logs-graph 의 response의 용량이 크다.
 압축되지 않은 채로 전송되고 있다.
 
-![response-size](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/25758373-c689-4fc5-8978-24bb55c44fbb/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210910%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210910T081124Z&X-Amz-Expires=86400&X-Amz-Signature=82de68d99c97d91fada06b9a87958fc7a0d95a3c777b10acb6f76a66a8b4543c&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![image](https://user-images.githubusercontent.com/31029000/133024810-4acb0f58-16bf-4692-abf8-abee77933151.png)
+
 
 
 ## 2. 개선안
@@ -22,7 +25,8 @@
 
 - 적용후 Lighthouse 결과(local환경이므로 TBT 결과만 참고)
   
-![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/aeee192c-cf91-4325-b0fd-9c0e668b9917/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210910%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210910T082334Z&X-Amz-Expires=86400&X-Amz-Signature=9b1a60c4caf994f6cbd95056e916b9e803ddb5957730287438ebaf12b4f2ef0e&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![image](https://user-images.githubusercontent.com/31029000/133024814-20524d70-fd81-472f-bc9c-32bdec6ae392.png)
+
 ![](https://imgur.com/WbpNavO.png)
 
 -> 여전히 Main Thread가 하는 일은 많다!
