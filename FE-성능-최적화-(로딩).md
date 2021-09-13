@@ -114,8 +114,7 @@ https://www.webpagetest.org/result/210907_BiDc7Y_91406eb153b07e7b75a97c6bc809e48
 
 => Chart 컴포넌트를 별도의 청크로 분리한 후 React.lazy, React.Suspense 를 이용하여 동적으로 import 한다
 
-<img width="100%" src="
-https://s3.us-west-2.amazonaws.com/secure.notion-static.com/2f4b9813-2468-45e6-9d50-371fc5836c1b/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210908%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210908T033211Z&X-Amz-Expires=86400&X-Amz-Signature=48daf015c7bcd08c1ba2c4f98d499d2261bc65431ad54f1d6121e30159128a1d&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22" alt="after-suspense" />
+<img width="100%" src="https://user-images.githubusercontent.com/31029000/133025291-8423193c-3656-4b92-8e8b-8d8996b52aa3.png" alt="after-suspense" />
 
 2. `History.js` 가 차지하는 번들 사이즈가 크다. (28.05Kb)
 
