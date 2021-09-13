@@ -65,7 +65,7 @@
 
 https://www.webpagetest.org/result/210907_AiDc2V_eca9d8e32ec8d8f5125558f3ba40dc01/
 
-![after-cache-control](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/2b9e3cea-1474-45e7-b27e-892d4263ece2/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210907%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210907T075425Z&X-Amz-Expires=86400&X-Amz-Signature=cec3796650226f1b9f01ce76d8b32b3366d79e1cba107ba402b76c449f3c7274&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22Untitled.png%22)
+![after-cache-control](https://imgur.com/7JrrXxn.png)
 
 ### 3. font 를 non-render-blocking resource로 변경
 1. 기본적으로 CSS는 render blocking resource이다.
