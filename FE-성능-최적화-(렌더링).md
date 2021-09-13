@@ -31,7 +31,8 @@
 ### 2. windowing libraries를 도입한다
 https://reactjs.org/docs/optimizing-performance.html#virtualize-long-lists
 - windowing 이란?
-
+  - 전체 데이터 중에 화면에 보이는 일부분의 데이터만 화면에 렌더링함
+  - 전체 데이터가 아닌 일부 데이터의 렌더링만 진행하므로 렌더링 소요 시간 감소 및 html 문서 내에 존재하는 DOM의 개수도 줄어듦
 - windowing library를 사용하므로, 전체 logs의 개수는 중요하지 않게 되어, 다시 6100개로 복구하였다.
 
 - 적용결과: TBT가 210ms ~ 400ms. 전체 main thread tasks의 수는 감소하지 않은 것 같다. style&layout 의 시간은 확실히 감소함
