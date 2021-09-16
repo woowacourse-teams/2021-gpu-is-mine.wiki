@@ -46,9 +46,13 @@ https://reactjs.org/docs/optimizing-performance.html#virtualize-long-lists
 ![](https://imgur.com/MVpBhAK.png)
 
 
-
-
 ### 3. logs, logs-graph 응답을 gzip 등으로 압축하여 전송한다
+![image](https://user-images.githubusercontent.com/46412689/133565677-d7d2c70b-e6d7-42eb-967c-f34c974870d8.png)
+![image](https://user-images.githubusercontent.com/46412689/133565828-a91b0203-fe10-439a-95e5-95f2d1ed99e4.png)
+![image](https://user-images.githubusercontent.com/46412689/133566227-fc4219dd-b8f4-43f7-9012-de1073fd3597.png)
+
+`logs` api의 용량의 눈에 띄게 줄어들었다. 529KB -> 48.1KB 하지만, 실제로 해당 응답을 다운로드 하는 시간은 크게 줄지 않았다.
+따라서 FCP, LCP와 같은 시간도 큰 변화는 존재하지 않았음
 
 
 ### 4. cache-control 응답 헤더 이용
