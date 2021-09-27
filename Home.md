@@ -27,6 +27,8 @@ Welcome to 'GPU is mine'
 - 7주차: 코기
 
 ## Tech logs
+- [GM 로그 관리를 위한 ELK Stack 설정 방법
+](https://github.com/woowacourse-teams/2021-gpu-is-mine/wiki/GM-%EB%A1%9C%EA%B7%B8-%EA%B4%80%EB%A6%AC%EB%A5%BC-%EC%9C%84%ED%95%9C-ELK-Stack-%EC%84%A4%EC%A0%95-%EB%B0%A9%EB%B2%95)
 - [Yarn berry 도입기](https://velog.io/@bigsaigon333/Yarn-berry-%EB%8F%84%EC%9E%85%EA%B8%B0)
 - [콜린, 동동의 FE 성능 최적화](https://rattle-king-c48.notion.site/GPU-IS-MINE-089cf77a60764695972a6644f1fb1194)
 - [배럴, 완태의 Elastic Stack 적용기](https://nauni.tistory.com/283)
