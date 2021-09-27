@@ -1,4 +1,4 @@
-ec2 인스턴스 생성
+OS 환경
 - ubuntu 18.04
 
 clone
