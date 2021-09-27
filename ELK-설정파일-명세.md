@@ -7,13 +7,11 @@
 -   Beats: 경량의 단일 목적 데이터 수집기 제품군
 -   Elastic Stack: EKL + Beat
 
-## ELK 설치하기
+## 우리 서비스 ELK Stack 구성
 
 ![ELK 모식도](https://user-images.githubusercontent.com/49307266/134849651-d8266937-7572-442d-8241-2005d031140c.png)
--   프로젝트를 하면서는 별도의 EC2에 docker 에 설치
--   [elk docker 설치 참고 레포짓토리](https://github.com/deviantony/docker-elk)
--   ELK 서버에 logstash, elasticsearch, kibana 를 설치 (logstash, kibana는 elasticsearch에 의존성을 가짐)
--   GM 서버에 filebeat 를 설치
+-   ElasticSeach, Logstash, Kibana는 [docker-elk 레포지토리](https://github.com/deviantony/docker-elk)를 참고하여 설정
+-   각각의 GM 서버에는 로그 정보를 Logstash에 전달하는 filebeat를 설치
 
 
 ## FileBeat
@@ -125,7 +123,9 @@ public interface LogRepository extends ElasticsearchRepository<Log, String> {
 }
 ```
 
-## docker-compose.yml [ELK 설정](https://github.com/gpu-is-mine/elk/blob/main/docker-compose.yml)
+## docker-compose.yml 설정
+
+[elk docker 설치 참고 레포짓토리](https://github.com/deviantony/docker-elk)의 설정 파일을 우리 환경에 맞게 수정을 진행했다.
 
 ```yml
 version: '3.2'
@@ -145,13 +145,13 @@ services:
         source: elasticsearch
         target: /usr/share/elasticsearch/data
     ports:
+      # EC2 인바운드 규칙으로 9000번 포트로 수정
       - "9000:9200"
       - "9300:9300"
     environment:
+      # OOM 에러를 해결하기 위해 메모리 크기 수정
       ES_JAVA_OPTS: "-Xmx1g -Xms1g"
       ELASTIC_PASSWORD: changeme
-      # Use single node discovery in order to disable production mode and avoid bootstrap checks.
-      # see: https://www.elastic.co/guide/en/elasticsearch/reference/current/bootstrap-checks.html
       discovery.type: single-node
     networks:
       - elk
@@ -171,11 +171,13 @@ services:
         target: /usr/share/logstash/pipeline
         read_only: true
     ports:
+      # EC2 인바운드 규칙으로 8000번 포트로 수정
       - "8000:5044"
       - "5000:5000/tcp"
       - "5000:5000/udp"
       - "9600:9600"
     environment:
+      # OOM 에러를 해결하기 위해 메모리 크기 수정
       LS_JAVA_OPTS: "-Xmx1g -Xms1g"
     networks:
       - elk
@@ -193,6 +195,7 @@ services:
         target: /usr/share/kibana/config/kibana.yml
         read_only: true
     ports:
+      # EC2 인바운드 규칙으로 8080번 포트로 수정
       - "8080:5601"
     networks:
       - elk
