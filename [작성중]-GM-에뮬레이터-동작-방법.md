@@ -1,7 +1,7 @@
 OS 환경
 - ubuntu 18.04
 
-clone https://github.com/gpu-is-mine/gpu-manager.git
+git clone https://github.com/gpu-is-mine/gpu-manager.git
 
 sudo apt update
 
