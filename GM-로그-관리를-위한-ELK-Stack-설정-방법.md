@@ -49,11 +49,7 @@ output.logstash:
 ```conf
 input {
         beats {
-                port => 포트번호
-        }
-
-        tcp {
-                port => 포트번호
+                port => Logstash에서 열어준 포트번호(default:5044)
         }
 }
 
