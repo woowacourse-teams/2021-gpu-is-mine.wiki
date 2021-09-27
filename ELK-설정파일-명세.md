@@ -9,6 +9,7 @@
 
 ## ELK 설치하기
 
+![ELK 모식도](https://user-images.githubusercontent.com/49307266/134849651-d8266937-7572-442d-8241-2005d031140c.png)
 -   프로젝트를 하면서는 별도의 EC2에 docker 에 설치
 -   [elk docker 설치 참고 레포짓토리](https://github.com/deviantony/docker-elk)
 -   ELK 서버에 logstash, elasticsearch, kibana 를 설치 (logstash, kibana는 elasticsearch에 의존성을 가짐)
@@ -47,7 +48,7 @@ output.logstash:
 
 -   filebeat 에서 로그를 받아 filter 로 분석하기
 
-```yml
+```conf
 input {
         beats {
                 port => 포트번호
@@ -122,6 +123,88 @@ public class ElasticClientConfig extends AbstractElasticsearchConfiguration {
 public interface LogRepository extends ElasticsearchRepository<Log, String> {
     List<Log> findByJobIdOrderByTime(Long jobId);
 }
+```
+
+## docker-compose.yml [ELK 설정](https://github.com/gpu-is-mine/elk/blob/main/docker-compose.yml)
+
+```yml
+version: '3.2'
+
+services:
+  elasticsearch:
+    build:
+      context: elasticsearch/
+      args:
+        ELK_VERSION: $ELK_VERSION
+    volumes:
+      - type: bind
+        source: ./elasticsearch/config/elasticsearch.yml
+        target: /usr/share/elasticsearch/config/elasticsearch.yml
+        read_only: true
+      - type: volume
+        source: elasticsearch
+        target: /usr/share/elasticsearch/data
+    ports:
+      - "9000:9200"
+      - "9300:9300"
+    environment:
+      ES_JAVA_OPTS: "-Xmx1g -Xms1g"
+      ELASTIC_PASSWORD: changeme
+      # Use single node discovery in order to disable production mode and avoid bootstrap checks.
+      # see: https://www.elastic.co/guide/en/elasticsearch/reference/current/bootstrap-checks.html
+      discovery.type: single-node
+    networks:
+      - elk
+
+  logstash:
+    build:
+      context: logstash/
+      args:
+        ELK_VERSION: $ELK_VERSION
+    volumes:
+      - type: bind
+        source: ./logstash/config/logstash.yml
+        target: /usr/share/logstash/config/logstash.yml
+        read_only: true
+      - type: bind
+        source: ./logstash/pipeline
+        target: /usr/share/logstash/pipeline
+        read_only: true
+    ports:
+      - "8000:5044"
+      - "5000:5000/tcp"
+      - "5000:5000/udp"
+      - "9600:9600"
+    environment:
+      LS_JAVA_OPTS: "-Xmx1g -Xms1g"
+    networks:
+      - elk
+    depends_on:
+      - elasticsearch
+
+  kibana:
+    build:
+      context: kibana/
+      args:
+        ELK_VERSION: $ELK_VERSION
+    volumes:
+      - type: bind
+        source: ./kibana/config/kibana.yml
+        target: /usr/share/kibana/config/kibana.yml
+        read_only: true
+    ports:
+      - "8080:5601"
+    networks:
+      - elk
+    depends_on:
+      - elasticsearch
+
+networks:
+  elk:
+    driver: bridge
+
+volumes:
+  elasticsearch:
 ```
 
 ## 참고자료
