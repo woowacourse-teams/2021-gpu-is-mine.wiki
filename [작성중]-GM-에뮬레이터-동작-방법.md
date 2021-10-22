@@ -27,4 +27,6 @@ sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose` 도커 설치
 
 `cd gpu-is-mine` 클론한 폴더 이동
 
-`python3 start-gpu-manager.py` gpu manager 실행
+`chmod 755 auto-script-gm.sh` 권한 변경
+
+`/bin/sh auto-script-gm.sh` gpu manager 실행
